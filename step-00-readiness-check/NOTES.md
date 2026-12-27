@@ -1,5 +1,5 @@
 # Step 00 notes: Are You Ready? Readiness Check
-
+Done when i have passed all 7 checks and documented them here.
 ## Tool versions
 
 | Tool | Version |
